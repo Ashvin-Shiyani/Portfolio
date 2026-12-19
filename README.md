@@ -1,66 +1,54 @@
-# 🌐 Ashvin Shiyani — Personal Portfolio
+# Ashvin Shiyani · Portfolio
 
-> Live Site: [ashvin-shiyani.github.io/Portfolio](https://ashvin-shiyani.github.io/Portfolio/)
+Live site: [ashvin-shiyani.github.io/Portfolio](https://ashvin-shiyani.github.io/Portfolio/)
 
----
+My personal portfolio. I'm a Computer Science Co-op student at Acadia University and a Technical Systems Analyst co-op at RBC.
 
-✨ About
+The page is a dotted notebook that a fountain pen writes as you scroll. The pen writes my name, then each section heading, circles the steps in my process, draws icons and ticks the projects. Scrolling back up rewinds it. Projects sit on a 3D shelf: the active one turns out to show its cover, and opening it grows a sheet of paper into a detail page.
 
-A clean, dark-themed personal portfolio built from scratch to showcase my projects, skills, and experience as a Computer Science Co-op student at Acadia University.
+## How it works
 
+- **Handwriting:** my name is drawn on a canvas from single-stroke cursive paths. It's smoothed with Catmull-Rom curves and filled with a slanted nib, so strokes go thick and thin like a real fountain pen.
+- **Scroll writing:** each heading, circle, icon and tick is a "piece" placed on a virtual timeline. Scroll position maps to that timeline, and budgets are scaled so the pen stays on screen.
+- **Project shelf:** CSS 3D transforms (`preserve-3d`, `rotateY`) on spine and cover faces, run by a `requestAnimationFrame` spring. Captions swap with the Web Animations API.
+- **Detail sheet:** a `clip-path` animation grows from the cover's on-screen rectangle. The screenshot is revealed through an SVG mask of turbulence-displaced circles, so it spreads like ink.
+- **Accessibility:** it respects `prefers-reduced-motion` and supports keyboard navigation on the shelf. Headings stay real text for screen readers.
 
-🚀 Features
+No frameworks, no build step: plain HTML, CSS and JavaScript.
 
+## Structure
 
-🌙 Dark / Light mode toggle — switch themes instantly from the navbar
-⌨️ Typing animation — dynamic role text in the hero section
-🖥️ Particle canvas background — animated hero with a Python-syntax terminal card
-📱 Fully responsive — works on desktop, tablet, and mobile
-⚡ Smooth scroll & animations — scroll reveal and active nav highlighting
-💼 Resume download — one click PDF download from the navbar
-🔗 Social links — GitHub, LinkedIn, Discord, Instagram, WhatsApp with brand colors on hover
+```
+index.html        page structure
+css/style.css     styles, one block per section
+js/main.js        content (top of file) and all behaviour
+assets/work/      project screenshots
+```
 
+To edit text, projects or skills, change the `MY CONTENT` block at the top of `js/main.js`.
 
+## Run locally
 
-🛠️ Built With
+```
+python -m http.server 8000
+```
 
-TechnologyPurposeHTML5StructureCSS3Styling & animationsJavaScriptInteractivity, typing effect, particle canvasFont Awesome 6IconsGoogle FontsDM Sans, DM Mono, FrauncesGitHub PagesHosting
+Then open http://localhost:8000.
 
+## Projects
 
-📂 Projects Showcased
+- **Distributed Rate Limiter:** Node.js, Redis (atomic Lua), PostgreSQL, React, JWT. [Live](https://rate-limiter-client.onrender.com) · [Code](https://github.com/Ashvin-Shiyani/rate-limiter-project)
+- **OpenAML:** Java 21, Spring Boot, PostgreSQL, GitHub Actions. [Code](https://github.com/Ashvin-Shiyani/OpenAML)
+- **API Gateway:** Node.js, Express. [Code](https://github.com/Ashvin-Shiyani/api-gateway)
+- **BI Platform:** React, Express, FastAPI, PostgreSQL, Docker. [Code](https://github.com/Ashvin-Shiyani/BI-Business-Intelligence--platform)
+- **Real-time Chat:** Node.js, Socket.io, SQLite. [Code](https://github.com/Ashvin-Shiyani/realtime-chat)
+- **Finance Dashboard:** Python, pandas, SQLite, matplotlib. [Code](https://github.com/Ashvin-Shiyani/Finance-Dashboard)
+- **Alien Invasion:** Python, Pygame. [Code](https://github.com/Ashvin-Shiyani/alien-invasion-game)
 
-⚙️ Distributed Rate Limiter
+## Contact
 
-A production-style rate limiting microservice supporting sliding window, token bucket, and fixed window algorithms — with a race condition fix using an atomic Lua script in Redis for correctness under concurrent load.
-Stack: Node.js, Express, PostgreSQL, Redis, React, JWT
-🔗 Live Demo · Repo
+- Email: ashvinshiyani10@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/ashvin-shiyani-06a877229/)
+- [GitHub](https://github.com/Ashvin-Shiyani)
 
-📈 BI Platform
-
-A full-stack business intelligence platform for uploading data and generating visual insights, combining a Python analytics service with a modern web frontend.
-Stack: React (Vite), Node.js/Express, Python (FastAPI), PostgreSQL
-
-💬 Real-Time Chat App
-
-Multi-user live chat using WebSockets — messages broadcast instantly with no refresh needed.
-Stack: Node.js, Socket.io, JavaScript, HTML/CSS
-
-📊 Finance Dashboard
-
-A desktop app where you upload a CSV file and instantly get visual charts and financial insights.
-Stack: Python, SQLite, Pandas, Matplotlib, CustomTkinter
-
-## 📬 Contact
-
-| | |
-|--|--|
-| 📧 Email | ashvinshiyani10@icloud.com |
-| 💼 LinkedIn | [linkedin.com/in/ashvin-shiyani-06a877229](https://www.linkedin.com/in/ashvin-shiyani-06a877229/) |
-| 🐙 GitHub | [github.com/Ashvin-Shiyani](https://github.com/Ashvin-Shiyani) |
-| 💬 WhatsApp | [Chat with me](https://api.whatsapp.com/send/?phone=17822325287) |
-
----
-
-## 📄 License
-
-© 2026 Ashvin Shiyani. All rights reserved.
+© 2026 Ashvin Shiyani

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+<rect width="960" height="600" fill="#f3ecdc"/>
+<rect width="960" height="44" fill="#16161a14"/>
+<circle cx="26" cy="22" r="7" fill="#ff5a36"/><circle cx="50" cy="22" r="7" fill="#e9c25a"/><circle cx="74" cy="22" r="7" fill="#7d9a7e"/>
+<rect x="60" y="78" width="40" height="40" rx="10" fill="#7d9a7e"/>
+<text x="116" y="106" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#16161a">BI Platform</text>
+<rect x="640" y="88" width="70" height="12" rx="6" fill="#16161a" opacity=".25"/><rect x="730" y="88" width="70" height="12" rx="6" fill="#16161a" opacity=".25"/><rect x="820" y="88" width="70" height="12" rx="6" fill="#16161a" opacity=".25"/>
+<rect x="60" y="210" width="420" height="40" rx="20" fill="#16161a"/>
+<rect x="60" y="268" width="340" height="40" rx="20" fill="#16161a"/>
+<rect x="60" y="326" width="250" height="40" rx="20" fill="#16161a" opacity=".35"/>
+<rect x="60" y="410" width="170" height="54" rx="27" fill="#7d9a7e"/>
+<rect x="600" y="360" width="50" height="110" rx="10" fill="#7d9a7e"/><rect x="670" y="280" width="50" height="190" rx="10" fill="#7d9a7e"/><rect x="740" y="210" width="50" height="260" rx="10" fill="#7d9a7e"/><rect x="810" y="320" width="50" height="150" rx="10" fill="#7d9a7e" opacity=".6"/>
+</svg>
